@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "smsconnect",
+        "uuid": 1234100,
+        "checksum": "gqaj0x"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
